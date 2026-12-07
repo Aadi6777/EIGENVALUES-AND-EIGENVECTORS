@@ -26,8 +26,8 @@ print("Eigen values are",values,"and Eigen Vectors are",vectors)
 ```
 
 ## Output:
+<img width="1470" height="956" alt="Screenshot 2026-12-07 at 9 14 15 AM" src="https://github.com/user-attachments/assets/e3f349fa-d345-44c3-a027-f630c8941fff" />
 
-<img width="1209" height="832" alt="image" src="https://github.com/user-attachments/assets/b3be3115-c765-405d-8930-273cdcbf7f92" />
 
 ## Result:
 Thus the Eigenvalue and Eigenvector is successfully solved using python program
